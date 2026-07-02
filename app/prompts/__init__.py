@@ -1,0 +1,1 @@
+"""Prompt templates and instructions for the SHL recommendation agent."""
